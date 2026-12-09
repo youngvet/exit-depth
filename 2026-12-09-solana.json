@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-09T14:40:00Z",
+  "source": "https://www.geckoterminal.com/solana/pools",
+  "method": "First eight displayed trending Solana pools in the board retrieved during the morning review. The observation time is approximate and does not attest to the timestamp of individual pool statistics. Market caps are the provider's displayed values.",
+  "pools": [
+    {"rank":1,"symbol":"LDR","pool":"BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ","age_floor_hours":8,"liquidity_usd":31900,"volume_24h_usd":736700,"market_cap_usd":211220},
+    {"rank":2,"symbol":"QI","pool":"cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn","age_floor_hours":1344,"liquidity_usd":79000,"volume_24h_usd":130300,"market_cap_usd":468860},
+    {"rank":3,"symbol":"CLAUDIA","pool":"Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr","age_floor_hours":1344,"liquidity_usd":565300,"volume_24h_usd":1400000,"market_cap_usd":13620000},
+    {"rank":4,"symbol":"BITCAT","pool":"SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8","age_floor_hours":16,"liquidity_usd":33900,"volume_24h_usd":1800000,"market_cap_usd":226380},
+    {"rank":5,"symbol":"Punch","pool":"A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq","age_floor_hours":6720,"liquidity_usd":115500,"volume_24h_usd":298800,"market_cap_usd":309750},
+    {"rank":6,"symbol":"JOSE","pool":"DooKsMJL138KtXmumQ14rrupLFPXwTDyn1azRzUXHcWH","age_floor_hours":4,"liquidity_usd":17700,"volume_24h_usd":571400,"market_cap_usd":72450},
+    {"rank":7,"symbol":"mihao","pool":"Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz","age_floor_hours":672,"liquidity_usd":201800,"volume_24h_usd":395800,"market_cap_usd":2520000},
+    {"rank":8,"symbol":"ALM","pool":"HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad","age_floor_hours":16,"liquidity_usd":64700,"volume_24h_usd":3000000,"market_cap_usd":869760}
+  ]
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exit Depth · Solana quote research</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1218;--panel:#111e26;--panel2:#14242d;--ink:#edf5f4;--dim:#a3b7bb;--border:#29414a;--green:#6bdfb5;--amber:#ffc486;--red:#ff988c;font-family:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top right,#183038 0,transparent 47%),var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
+main{max-width:1160px;margin:auto;padding:35px clamp(16px,4vw,48px) 48px}header{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end;padding:16px 0 27px;border-bottom:1px solid var(--border)}
+h1{font-size:clamp(2.9rem,6vw,5rem);line-height:.96;margin:0;letter-spacing:-.065em}h2,h3{letter-spacing:-.025em;margin:0}h2{font-size:25px}p{margin:7px 0}a{color:var(--green)}.subtitle{color:var(--dim);margin-top:13px}.stamp{color:var(--dim);text-align:right;font-size:13px;max-width:250px}
+.controls{margin:25px 0;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:18px;padding:15px 17px;background:var(--panel);border:1px solid var(--border);border-radius:9px}
+.controls fieldset{border:0;padding:0;margin:0}.controls legend,.eyebrow{font-size:12px;font-weight:700;color:var(--dim);text-transform:uppercase;letter-spacing:.085em}.choices{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px}
+button{background:#172c33;color:var(--ink);border:1px solid var(--border);border-radius:6px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed="true"]{background:#214a44;color:#c5f8e4;border-color:#4a8e7f}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.stress{justify-self:end}.stress label{display:block;font-size:13px;color:var(--dim)}.stress input{width:min(215px,45vw);accent-color:var(--green)}output{display:inline-block;min-width:50px;font-variant-numeric:tabular-nums;font-weight:700}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.39fr);gap:17px}.panel{background:var(--panel);border:1px solid var(--border);border-radius:9px;padding:18px;min-width:0}
+.legend{color:var(--dim);font-size:13px;margin-bottom:10px}
+.row{padding:15px 0;border-bottom:1px solid var(--border)}.row:last-child{border-bottom:0;padding-bottom:3px}.rowhead,.meta{display:flex;justify-content:space-between;gap:8px}.rowhead span,.mono{font-variant-numeric:tabular-nums}.rowhead h3{font-size:20px}
+.bar{height:13px;position:relative;background:#23343c;border-radius:4px;margin:8px 0}.amount{width:var(--width);height:100%;background:var(--green);border-radius:4px}.amount.fail{background:var(--red)}
+.gate{width:2px;height:17px;top:-2px;position:absolute;background:#e8f0eb;left:var(--gate)}.meta,.note{font-size:13px;color:var(--dim)}.meta{flex-wrap:wrap}
+aside ul{padding-left:17px;margin-bottom:4px;color:var(--dim)}aside li{margin:10px 0}.good{color:var(--green)}.bad{color:var(--red)}.tablebox{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border)}th{color:var(--dim);font-weight:600}
+#history{margin-top:17px}#history h2{margin-bottom:5px}details{border-bottom:1px solid var(--border);padding:9px 0}summary{cursor:pointer;color:var(--ink);font-weight:650}.evidence{margin-top:14px}.evidence p{font-size:13px;color:var(--dim);overflow-wrap:anywhere}footer{color:var(--dim);font-size:13px;margin:18px 0 0}
+@media(max-width:760px){header,.grid{grid-template-columns:1fr}.stamp{text-align:left}.controls{grid-template-columns:1fr}.stress{justify-self:start}.rowhead h3{font-size:19px}}
+</style>
+</head>
+<body><main>
+<header><div><h1>Exit Depth</h1><p class="subtitle">What a Solana token costs to buy and sell at a real size.</p></div><p class="stamp" id="stamp"></p></header>
+<section class="controls" aria-label="Quote filters">
+<fieldset><legend>USDC starting amount</legend><div class="choices" id="choices"></div></fieldset>
+<div class="stress"><label for="stress">Add a hypothetical wallet or execution cost</label><input id="stress" type="range" min="0" max="4" step=".25" value="0"> <output id="stressValue" for="stress"></output></div>
+</section>
+<div class="grid">
+<section class="panel" aria-labelledby="costsTitle">
+<h2 id="costsTitle">Round-trip cost</h2><p class="legend">Buy, then immediately quote a sell of the same quantity. White marker shows the 2% research limit.</p><div id="costs"></div>
+</section>
+<aside class="panel">
+<h2>Read the result</h2>
+<ul><li>CoinGecko pool liquidity is the value of both sides of one pool.</li><li>Jupiter can route through other pools. The quote gives a price at the recorded moment.</li><li>The estimate includes two base signatures. Wallet priority fees, account setup and actual slippage can change the cost.</li><li>A low round-trip cost clears one filter. Forward results and a holder review remain pending.</li></ul>
+</aside>
+</div>
+<section class="panel" id="history"><h2>Quote history</h2><p class="note">Recorded observations in Eastern time. Added costs affect the chart above.</p><div class="tablebox"><table><thead><tr><th scope="col">Token</th><th scope="col">Entry quote</th><th scope="col">USDC out</th><th scope="col">Cost before wallet fees</th><th scope="col">Quoted platform fee</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+<div class="evidence" id="evidence"></div></section>
+<footer>On-chain data provided by <a href="https://www.geckoterminal.com">GeckoTerminal</a> and <a href="https://www.coingecko.com/en/api/">CoinGecko API</a> as indicated per capture · <a href="https://developers.jup.ag/docs/swap">Jupiter quote API</a> · <a href="https://solana.com/docs/core/fees">Solana fees</a> · Archived quote demo</footer>
+</main>
+<script>
+const data = /* QUOTE_DATA */ null;
+let size = new URLSearchParams(location.search).get("size") || "200";
+if (!Object.hasOwn(data, size)) size = Object.keys(data)[0];
+const usd = new Intl.NumberFormat("en-US", {style:"currency",currency:"USD"});
+const compactUsd = new Intl.NumberFormat("en-US", {style:"currency",currency:"USD",notation:"compact",maximumFractionDigits:1});
+const when = new Intl.DateTimeFormat("en-US", {timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",second:"2-digit"});
+const money = v => usd.format(Number(v));
+const time = v => when.format(new Date(v));
+const el = (tag, text, className) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+};
+const link = (label, url) => {
+  const node = el("a", label);
+  if (new URL(url).protocol === "https:") node.href = url;
+  return node;
+};
+function estimate(row, extra = 0) {
+  const cost = Number(row.size) - Number(row.returns) + Number(row.baseFees) + extra;
+  return {cost, pct: 100 * cost / Number(row.size)};
+}
+const controls = document.querySelector("#choices");
+Object.keys(data).sort((a,b) => Number(a)-Number(b)).forEach(k => {
+  const button = el("button", money(k).replace(".00", ""));
+  button.type = "button";
+  button.dataset.size = k;
+  button.addEventListener("click", () => { size = k; render(); });
+  controls.append(button);
+});
+const stress = document.querySelector("#stress");
+const initialStress = Number(new URLSearchParams(location.search).get("extra"));
+if (Number.isFinite(initialStress)) stress.value = initialStress;
+stress.addEventListener("input", render);
+function render() {
+  const extra = Number(stress.value);
+  document.querySelector("#stressValue").textContent = money(extra);
+  for (const b of controls.children) b.setAttribute("aria-pressed", b.dataset.size === size);
+  const rows = data[size];
+  const latest = [...new Map([...rows].reverse().map(row => [row.pool,row])).values()]
+    .sort((a,b) => (a.error ? Infinity : estimate(a,extra).pct) - (b.error ? Infinity : estimate(b,extra).pct));
+  document.querySelector("#stamp").textContent = "Archived quotes · " + time(rows[0].buyTime) + " ET";
+  const chart = document.querySelector("#costs"); chart.replaceChildren();
+  const range = Math.max(3.5, ...latest.filter(row => !row.error).map(row => estimate(row,extra).pct));
+  const evidence = document.querySelector("#evidence"); evidence.replaceChildren();
+  for (const row of latest) {
+    if (row.error) {
+      const item = el("div", undefined, "row");
+      item.append(el("h3", row.token), el("p", "No current quote pair · " + time(row.buyTime) + " ET", "bad"),
+        el("p", row.error, "note"));
+      chart.append(item);
+      continue;
+    }
+    const result = estimate(row,extra);
+    const pass = result.pct <= Number(row.floor)*100;
+    const item = el("div", undefined,"row");
+    const title = el("div",undefined,"rowhead");
+    title.append(el("h3",row.token),el("strong",result.pct.toFixed(2)+"%",pass?"good":"bad"));
+    const bar = el("div",undefined,"bar"); bar.setAttribute("aria-hidden","true");
+    const amount = el("div",undefined,pass?"amount":"amount fail");
+    amount.style.setProperty("--width",100*Math.max(0,result.pct)/range+"%");
+    const gate = el("div",undefined,"gate"); gate.style.setProperty("--gate",100*Number(row.floor)*100/range+"%");
+    bar.append(amount,gate);
+    const meta = el("div",undefined,"meta");
+    meta.append(el("span",money(result.cost)+" modeled cost"),el("span",money(row.returns)+" quoted exit"),el("span",compactUsd.format(Number(row.liquidity))+" pool liquidity"));
+    item.append(title,bar,meta); chart.append(item);
+    const details = el("details");
+    details.append(el("summary",row.token+" quote evidence"));
+    details.append(el("p","Mint "+row.mint),el("p","Buy "+time(row.buyTime)+" ET via "+row.entryRoute.join(" → ")+" · Sell "+time(row.sellTime)+" ET via "+row.exitRoute.join(" → ")+"."));
+    details.append(el("p",row.samePool ? "Both quotes routed at least partly through the discovery pool." : "At least one quote used a route outside the discovery pool."));
+    const cites = el("p"); cites.append(link(row.provider+" pool",row.poolUrl)," · ",link("Refresh buy quote",row.buyUrl)," · ",link("Refresh reverse quote",row.sellUrl));
+    details.append(cites); evidence.append(details);
+  }
+  const body = document.querySelector("#historyRows"); body.replaceChildren();
+  for (const row of rows) {
+    const tr = el("tr");
+    const values = row.error ? ["Unavailable", "—", "—"] : [money(row.returns), estimate(row).pct.toFixed(2)+"%",
+      String(row.buyFeeBps)+" bps buy / "+String(row.sellFeeBps)+" bps sell"];
+    [row.token, time(row.buyTime)+" ET", ...values].forEach(v => tr.append(el("td",v)));
+    body.append(tr);
+  }
+}
+render();
+</script>
+</body></html>
