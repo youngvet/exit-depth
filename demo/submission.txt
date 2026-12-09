@@ -1,0 +1,23 @@
+EXIT DEPTH — LONG TAIL ANALYTICS TRACK
+
+Short description
+Exit Depth shows what a Solana token would cost to get into and exit at a real
+size. CoinGecko identifies the pool and token, then two Jupiter quotes price
+both directions. Readers compare order sizes, see the underlying routes and
+timestamps, and add a hypothetical wallet cost before using the data in a
+paper-trading decision.
+
+Publishing checklist
+1. Request complimentary CoinGecko Analyst access by December 12 at 6:59 p.m.
+   Eastern. https://tally.so/r/4arjxO
+2. Set the approved key locally as COINGECKO_PRO_API_KEY. Refresh live captures,
+   confirm the collector records CoinGecko API Pro, and rebuild the dashboard.
+3. Publish this project to a public GitHub repository and serve index.html at a
+   public demo URL. Verify both links while signed out. Keep keys private.
+4. Upload the narrated demo video to YouTube, Loom, or X and verify playback
+   without signing in. The sponsor requires a video under three minutes.
+5. Submit the three links from the official listing before December 15 at
+   6:59 p.m. Eastern. Results are scheduled for December 22.
+
+Official track and judging criteria
+https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
