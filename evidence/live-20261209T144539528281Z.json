@@ -1,0 +1,1098 @@
+{
+  "archived_at": "2026-12-09T14:45:39.439240+00:00",
+  "discovery_observed_at": "2026-12-09T14:40:00+00:00",
+  "earliest_second_check": "2026-12-09T18:40:00+00:00",
+  "results": [
+    {
+      "symbol": "CLAUDIA",
+      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "pool_record": {
+        "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+        "observed_at": "2026-12-09T14:45:28.275661+00:00",
+        "data": {
+          "data": {
+            "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+            "type": "pool",
+            "attributes": {
+              "base_token_price_usd": "0.0141885884448656193124855704704316861975388957007861735791374594",
+              "base_token_price_native_currency": "0.000226606662308617",
+              "quote_token_price_usd": "62.618644884469201862113757129932094761260834482",
+              "quote_token_price_native_currency": "1.0",
+              "base_token_price_quote_token": "0.0002266066623",
+              "quote_token_price_base_token": "4412.932920031",
+              "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+              "name": "CLAUDIA / SOL",
+              "pool_name": "CLAUDIA / SOL",
+              "pool_fee_percentage": null,
+              "pool_created_at": "2026-10-07T01:44:30Z",
+              "fdv_usd": "13425403.0065596",
+              "market_cap_usd": "13425403.0065596",
+              "price_change_percentage": {
+                "m5": "1.121",
+                "m15": "-0.923",
+                "m30": "-1.812",
+                "h1": "-6.118",
+                "h6": "-6.188",
+                "h24": "10.173"
+              },
+              "transactions": {
+                "m5": {
+                  "buys": 9,
+                  "sells": 17,
+                  "buyers": 9,
+                  "sellers": 17,
+                  "unique_traders": 26
+                },
+                "m15": {
+                  "buys": 88,
+                  "sells": 54,
+                  "buyers": 72,
+                  "sellers": 51,
+                  "unique_traders": 118
+                },
+                "m30": {
+                  "buys": 197,
+                  "sells": 100,
+                  "buyers": 133,
+                  "sellers": 78,
+                  "unique_traders": 198
+                },
+                "h1": {
+                  "buys": 379,
+                  "sells": 151,
+                  "buyers": 227,
+                  "sellers": 109,
+                  "unique_traders": 315
+                },
+                "h6": {
+                  "buys": 1248,
+                  "sells": 929,
+                  "buyers": 629,
+                  "sellers": 498,
+                  "unique_traders": 960
+                },
+                "h24": {
+                  "buys": 6739,
+                  "sells": 5838,
+                  "buyers": 2507,
+                  "sellers": 2105,
+                  "unique_traders": 3579
+                }
+              },
+              "volume_usd": {
+                "m5": "3826.3714788569",
+                "m15": "18004.0515784166",
+                "m30": "37325.1484937387",
+                "h1": "57798.9383991892",
+                "h6": "196654.119775449",
+                "h24": "1364383.20270708"
+              },
+              "reserve_in_usd": "565150.7606",
+              "locked_liquidity_percentage": "100.0"
+            },
+            "relationships": {
+              "base_token": {
+                "data": {
+                  "id": "solana_2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+                  "type": "token"
+                }
+              },
+              "quote_token": {
+                "data": {
+                  "id": "solana_So11111111111111111111111111111111111111112",
+                  "type": "token"
+                }
+              },
+              "dex": {
+                "data": {
+                  "id": "pumpswap",
+                  "type": "dex"
+                }
+              }
+            }
+          }
+        }
+      },
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "liquidity_usd": "565150.7606",
+      "age_hours": 1525.02,
+      "elapsed_from_first_hours": 0.09,
+      "buy": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&amount=200000000",
+        "observed_at": "2026-12-09T14:45:28.423163+00:00",
+        "data": {
+          "swapMode": "ExactIn",
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+          "inAmount": "200000000",
+          "outAmount": "13744623061",
+          "priceImpactPct": "-0.00940842077406907",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 199.96866592935731,
+              "swapInfo": {
+                "ammKey": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+                "label": "Whirlpools",
+                "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "199800000",
+                "outAmount": "3181933059"
+              }
+            },
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 199.96866592935731,
+              "swapInfo": {
+                "ammKey": "DfHEafDf9vk6tJzo7UEUQK6hMWnikzFvvW55WsxDyJuU",
+                "label": "Meteora DLMM",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+                "inAmount": "3181933059",
+                "outAmount": "13744623061"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "swapType": "aggregator",
+          "router": "dflow",
+          "guaranteedPrice": false,
+          "gasless": false,
+          "jitOptimized": false,
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "requestId": "01a25b44-3c89-72bc-ab44-90c0d9a550df",
+          "taker": null,
+          "transaction": null,
+          "slippageBps": 0,
+          "otherAmountThreshold": "13744623061",
+          "inUsdValue": 199.96866592935731,
+          "outUsdValue": 198.08727657866467,
+          "swapUsdValue": 199.96866592935731,
+          "priceImpact": -0.940842077406907,
+          "mode": "ultra",
+          "totalTime": 95
+        }
+      },
+      "sell": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=13744623061",
+        "observed_at": "2026-12-09T14:45:30.628405+00:00",
+        "data": {
+          "swapType": "aggregator",
+          "inAmount": "13744623061",
+          "outAmount": "198346491",
+          "otherAmountThreshold": "198346491",
+          "swapMode": "ExactIn",
+          "slippageBps": 0,
+          "priceImpactPct": "0.0013985333765183837",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 198.31541598519638,
+              "swapInfo": {
+                "ammKey": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+                "label": "Pump.fun Amm",
+                "inputMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "13744623061",
+                "outAmount": "3162750969"
+              }
+            },
+            {
+              "percent": 68.27,
+              "bps": 6827,
+              "usdValue": 135.38993449309356,
+              "swapInfo": {
+                "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+                "label": "BisonFi",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "2159210086",
+                "outAmount": "135544704"
+              }
+            },
+            {
+              "percent": 31.73,
+              "bps": 3173,
+              "usdValue": 62.92548149210281,
+              "swapInfo": {
+                "ammKey": "AtssQD4BpztiaK3q1JvYyjE9j53FQiV2cBgYZHMCFF7n",
+                "label": "Obsidian",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "1003540883",
+                "outAmount": "63000332"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "transaction": null,
+          "gasless": false,
+          "jitOptimized": false,
+          "taker": null,
+          "inputMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+          "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "01a25b44-4529-7406-911a-b0457b91090a",
+          "inUsdValue": 198.03845259940206,
+          "outUsdValue": 198.31541598519638,
+          "swapUsdValue": 198.31541598519638,
+          "priceImpact": 0.13985333765183838,
+          "mode": "ultra",
+          "totalTime": 96
+        }
+      },
+      "quote_metrics": {
+        "quote_gap_seconds": 2.205242,
+        "token_amount_atomic": "13744623061",
+        "returned_usdc": "198.346491",
+        "route_shortfall_usdc": "1.653509",
+        "two_base_signatures_estimate_usdc": "0.0006261864488446920186211375713",
+        "estimated_cost_fraction_before_wallet_specific_fees": "0.00827067593224422346009310569",
+        "remaining_usdc_before_two_percent_limit": "2.345864813551155307981378862",
+        "buy_fee_bps": 10,
+        "sell_fee_bps": 10,
+        "buy_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "sell_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "buy_route": [
+          "Whirlpools",
+          "Meteora DLMM"
+        ],
+        "sell_route": [
+          "Pump.fun Amm",
+          "BisonFi",
+          "Obsidian"
+        ],
+        "discovery_pool_used_on_buy": false,
+        "discovery_pool_used_on_sell": true,
+        "wallet_specific_network_fees_status": "Unverified. Wallet-free quotes do not price the final priority fee or token-account setup.",
+        "cost_gate": "Provisionally below 2%, pending wallet-specific fees",
+        "token_amount": "13744.623061"
+      },
+      "mint_controls": {
+        "decimals": 6,
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "supply": "946211320688032",
+        "extensions": [
+          {
+            "extension": "metadataPointer",
+            "state": {
+              "authority": null,
+              "metadataAddress": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
+            }
+          },
+          {
+            "extension": "tokenMetadata",
+            "state": {
+              "additionalMetadata": [],
+              "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+              "name": "Claudia",
+              "symbol": "CLAUDIA",
+              "updateAuthority": null,
+              "uri": "https://md.sdfgsdfsdf.uk/metadata/mJFdP4p2"
+            }
+          }
+        ],
+        "program": "spl-token-2022"
+      }
+    },
+    {
+      "symbol": "Punch",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "pool_record": {
+        "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+        "observed_at": "2026-12-09T14:45:30.706100+00:00",
+        "data": {
+          "data": {
+            "id": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+            "type": "pool",
+            "attributes": {
+              "base_token_price_usd": "0.00034589172034942185030213674852048619687999784359163154899185337",
+              "base_token_price_native_currency": "0.00000548316070621783",
+              "quote_token_price_usd": "62.651610960118134072603336328098819757744103209",
+              "quote_token_price_native_currency": "1.0",
+              "base_token_price_quote_token": "0.000005483160706",
+              "quote_token_price_base_token": "182376.56227475",
+              "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+              "name": "Punch / SOL",
+              "pool_name": "Punch / SOL",
+              "pool_fee_percentage": null,
+              "pool_created_at": "2026-02-05T09:01:05Z",
+              "fdv_usd": "345789.30289148",
+              "market_cap_usd": "345789.302892544",
+              "price_change_percentage": {
+                "m5": "11.081",
+                "m15": "16.71",
+                "m30": "3.694",
+                "h1": "-6.923",
+                "h6": "30.815",
+                "h24": "95.836"
+              },
+              "transactions": {
+                "m5": {
+                  "buys": 11,
+                  "sells": 11,
+                  "buyers": 10,
+                  "sellers": 10,
+                  "unique_traders": 20
+                },
+                "m15": {
+                  "buys": 31,
+                  "sells": 21,
+                  "buyers": 23,
+                  "sellers": 19,
+                  "unique_traders": 40
+                },
+                "m30": {
+                  "buys": 61,
+                  "sells": 48,
+                  "buyers": 46,
+                  "sellers": 36,
+                  "unique_traders": 71
+                },
+                "h1": {
+                  "buys": 174,
+                  "sells": 121,
+                  "buyers": 108,
+                  "sellers": 85,
+                  "unique_traders": 159
+                },
+                "h6": {
+                  "buys": 1702,
+                  "sells": 1419,
+                  "buyers": 752,
+                  "sellers": 650,
+                  "unique_traders": 906
+                },
+                "h24": {
+                  "buys": 2092,
+                  "sells": 1813,
+                  "buyers": 877,
+                  "sellers": 748,
+                  "unique_traders": 1058
+                }
+              },
+              "volume_usd": {
+                "m5": "3343.5252210872",
+                "m15": "5286.9790299563",
+                "m30": "9343.5925164175",
+                "h1": "21939.1312803048",
+                "h6": "241280.906155368",
+                "h24": "302954.170750128"
+              },
+              "reserve_in_usd": "122511.4513",
+              "locked_liquidity_percentage": "99.9794811868394"
+            },
+            "relationships": {
+              "base_token": {
+                "data": {
+                  "id": "solana_NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+                  "type": "token"
+                }
+              },
+              "quote_token": {
+                "data": {
+                  "id": "solana_So11111111111111111111111111111111111111112",
+                  "type": "token"
+                }
+              },
+              "dex": {
+                "data": {
+                  "id": "pumpswap",
+                  "type": "dex"
+                }
+              }
+            }
+          }
+        }
+      },
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "liquidity_usd": "122511.4513",
+      "age_hours": 7373.74,
+      "elapsed_from_first_hours": 0.09,
+      "buy": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&amount=200000000",
+        "observed_at": "2026-12-09T14:45:32.838711+00:00",
+        "data": {
+          "swapType": "aggregator",
+          "inAmount": "200000000",
+          "outAmount": "552799460172",
+          "otherAmountThreshold": "552799460172",
+          "swapMode": "ExactIn",
+          "slippageBps": 0,
+          "priceImpactPct": "-0.007535710621228225",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 199.96866592935731,
+              "swapInfo": {
+                "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+                "label": "BisonFi",
+                "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "200000000",
+                "outAmount": "3185986684"
+              }
+            },
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 199.96866592935731,
+              "swapInfo": {
+                "ammKey": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+                "label": "Pump.fun Amm",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+                "inAmount": "3185986684",
+                "outAmount": "553352812984"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "transaction": null,
+          "gasless": false,
+          "jitOptimized": false,
+          "taker": null,
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "01a25b44-4dcb-7615-8346-83bfc82f0d30",
+          "inUsdValue": 199.96866592935731,
+          "outUsdValue": 198.46175992960062,
+          "swapUsdValue": 199.96866592935731,
+          "priceImpact": -0.7535710621228225,
+          "mode": "ultra",
+          "totalTime": 96
+        }
+      },
+      "sell": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=552799460172",
+        "observed_at": "2026-12-09T14:45:35.038888+00:00",
+        "data": {
+          "swapType": "aggregator",
+          "inAmount": "552799460172",
+          "outAmount": "194379836",
+          "otherAmountThreshold": "194379836",
+          "swapMode": "ExactIn",
+          "slippageBps": 0,
+          "priceImpactPct": "-0.0207212587887111",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 194.3493824424363,
+              "swapInfo": {
+                "ammKey": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+                "label": "Pump.fun Amm",
+                "inputMint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "552799460172",
+                "outAmount": "3100124776"
+              }
+            },
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 194.3493824424363,
+              "swapInfo": {
+                "ammKey": "AtssQD4BpztiaK3q1JvYyjE9j53FQiV2cBgYZHMCFF7n",
+                "label": "Obsidian",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "3100124776",
+                "outAmount": "194574410"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "transaction": null,
+          "gasless": false,
+          "jitOptimized": false,
+          "taker": null,
+          "inputMint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+          "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "01a25b44-5662-710d-aced-2af7064f7a1e",
+          "inUsdValue": 198.46175992960062,
+          "outUsdValue": 194.3493824424363,
+          "swapUsdValue": 194.3493824424363,
+          "priceImpact": -2.07212587887111,
+          "mode": "ultra",
+          "totalTime": 97
+        }
+      },
+      "quote_metrics": {
+        "quote_gap_seconds": 2.200177,
+        "token_amount_atomic": "552799460172",
+        "returned_usdc": "194.379836",
+        "route_shortfall_usdc": "5.620164",
+        "two_base_signatures_estimate_usdc": "0.0006265161096011813407260333633",
+        "estimated_cost_fraction_before_wallet_specific_fees": "0.02810395258054800590670363016",
+        "remaining_usdc_before_two_percent_limit": "-1.620790516109601181340726033",
+        "buy_fee_bps": 10,
+        "sell_fee_bps": 10,
+        "buy_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "sell_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "buy_route": [
+          "BisonFi",
+          "Pump.fun Amm"
+        ],
+        "sell_route": [
+          "Pump.fun Amm",
+          "Obsidian"
+        ],
+        "discovery_pool_used_on_buy": true,
+        "discovery_pool_used_on_sell": true,
+        "wallet_specific_network_fees_status": "Unverified. Wallet-free quotes do not price the final priority fee or token-account setup.",
+        "cost_gate": "Failed on indicative quote plus estimated base fees",
+        "token_amount": "552799.460172"
+      },
+      "mint_controls": {
+        "decimals": 6,
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "supply": "999703903266517",
+        "extensions": [
+          {
+            "extension": "metadataPointer",
+            "state": {
+              "authority": null,
+              "metadataAddress": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+            }
+          },
+          {
+            "extension": "tokenMetadata",
+            "state": {
+              "additionalMetadata": [],
+              "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+              "name": "\u30d1\u30f3\u30c1",
+              "symbol": "Punch",
+              "updateAuthority": null,
+              "uri": "https://metadata.rapidlaunch.io/metadata/5058a272-31c9-4244-8670-31e9094ad1a2.json"
+            }
+          }
+        ],
+        "program": "spl-token-2022"
+      }
+    },
+    {
+      "symbol": "mihao",
+      "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "pool_record": {
+        "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+        "observed_at": "2026-12-09T14:45:35.121860+00:00",
+        "data": {
+          "data": {
+            "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+            "type": "pool",
+            "attributes": {
+              "base_token_price_usd": "0.00277065774306003340527582020439235372152524344242816191505649925",
+              "base_token_price_native_currency": "0.0000440455640768102",
+              "quote_token_price_usd": "62.503718945066348407085466131638811125238960675",
+              "quote_token_price_native_currency": "1.0",
+              "base_token_price_quote_token": "0.00004404556408",
+              "quote_token_price_base_token": "22703.7619101919",
+              "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+              "name": "mihao / SOL",
+              "pool_name": "mihao / SOL",
+              "pool_fee_percentage": null,
+              "pool_created_at": "2026-10-25T16:43:15Z",
+              "fdv_usd": "2606615.46457526",
+              "market_cap_usd": "2606615.6131853",
+              "price_change_percentage": {
+                "m5": "1.516",
+                "m15": "4.277",
+                "m30": "3.993",
+                "h1": "2.583",
+                "h6": "-5.817",
+                "h24": "-17.469"
+              },
+              "transactions": {
+                "m5": {
+                  "buys": 14,
+                  "sells": 19,
+                  "buyers": 9,
+                  "sellers": 19,
+                  "unique_traders": 27
+                },
+                "m15": {
+                  "buys": 47,
+                  "sells": 45,
+                  "buyers": 25,
+                  "sellers": 38,
+                  "unique_traders": 60
+                },
+                "m30": {
+                  "buys": 65,
+                  "sells": 59,
+                  "buyers": 33,
+                  "sellers": 49,
+                  "unique_traders": 73
+                },
+                "h1": {
+                  "buys": 155,
+                  "sells": 88,
+                  "buyers": 76,
+                  "sellers": 74,
+                  "unique_traders": 130
+                },
+                "h6": {
+                  "buys": 1206,
+                  "sells": 596,
+                  "buyers": 447,
+                  "sellers": 354,
+                  "unique_traders": 621
+                },
+                "h24": {
+                  "buys": 4275,
+                  "sells": 2215,
+                  "buyers": 1164,
+                  "sellers": 1042,
+                  "unique_traders": 1656
+                }
+              },
+              "volume_usd": {
+                "m5": "1356.6852418924",
+                "m15": "5101.6071317958",
+                "m30": "6136.1956720124",
+                "h1": "10621.0227734831",
+                "h6": "128507.878526361",
+                "h24": "398751.255874089"
+              },
+              "reserve_in_usd": "205309.9866",
+              "locked_liquidity_percentage": "100.0"
+            },
+            "relationships": {
+              "base_token": {
+                "data": {
+                  "id": "solana_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+                  "type": "token"
+                }
+              },
+              "quote_token": {
+                "data": {
+                  "id": "solana_So11111111111111111111111111111111111111112",
+                  "type": "token"
+                }
+              },
+              "dex": {
+                "data": {
+                  "id": "pumpswap",
+                  "type": "dex"
+                }
+              }
+            }
+          }
+        }
+      },
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "liquidity_usd": "205309.9866",
+      "age_hours": 1078.04,
+      "elapsed_from_first_hours": 0.09,
+      "buy": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&outputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&amount=200000000",
+        "observed_at": "2026-12-09T14:45:37.245352+00:00",
+        "data": {
+          "swapType": "aggregator",
+          "inAmount": "200000000",
+          "outAmount": "70968793606",
+          "otherAmountThreshold": "70968793606",
+          "swapMode": "ExactIn",
+          "slippageBps": 0,
+          "priceImpactPct": "-0.010160585244887882",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 199.96866592935731,
+              "swapInfo": {
+                "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+                "label": "BisonFi",
+                "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "200000000",
+                "outAmount": "3185805957"
+              }
+            },
+            {
+              "percent": 35.75,
+              "bps": 3575,
+              "usdValue": 71.48879806974524,
+              "swapInfo": {
+                "ammKey": "92iqiEu5XADScMugFLSjaQUqS1uAKWeCsstNuJo35Cbs",
+                "label": "Meteora DLMM",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+                "inAmount": "1138925629",
+                "outAmount": "25422306258"
+              }
+            },
+            {
+              "percent": 64.25,
+              "bps": 6425,
+              "usdValue": 128.47986785961209,
+              "swapInfo": {
+                "ammKey": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+                "label": "Pump.fun Amm",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+                "inAmount": "2046880328",
+                "outAmount": "45617527181"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "transaction": null,
+          "gasless": false,
+          "jitOptimized": false,
+          "taker": null,
+          "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "outputMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "01a25b44-5f00-73a0-b854-55bcc6253f75",
+          "inUsdValue": 199.96866592935731,
+          "outUsdValue": 197.93686725287557,
+          "swapUsdValue": 199.96866592935731,
+          "priceImpact": -1.0160585244887883,
+          "mode": "ultra",
+          "totalTime": 94
+        }
+      },
+      "sell": {
+        "url": "https://api.jup.ag/swap/v2/order?inputMint=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&amount=70968793606",
+        "observed_at": "2026-12-09T14:45:39.439182+00:00",
+        "data": {
+          "swapType": "aggregator",
+          "inAmount": "70968793606",
+          "outAmount": "198360852",
+          "otherAmountThreshold": "198360852",
+          "swapMode": "ExactIn",
+          "slippageBps": 0,
+          "priceImpactPct": "0.0019850141503751887",
+          "routePlan": [
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 198.32977473525347,
+              "swapInfo": {
+                "ammKey": "8N9bUK6zfZFmuGa4dEpeEoj9Cs4VZSxhdMCMtZALHR5z",
+                "label": "Meteora DLMM",
+                "inputMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+                "outputMint": "So11111111111111111111111111111111111111112",
+                "inAmount": "70968793606",
+                "outAmount": "3163553063"
+              }
+            },
+            {
+              "percent": 100,
+              "bps": 10000,
+              "usdValue": 198.32977473525347,
+              "swapInfo": {
+                "ammKey": "8FnX3xo2yYw3EUE6w3nQA4GfXGS9wpK6oj3veJpbFzLo",
+                "label": "BisonFi",
+                "inputMint": "So11111111111111111111111111111111111111112",
+                "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "inAmount": "3163553063",
+                "outAmount": "198559411"
+              }
+            }
+          ],
+          "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "feeBps": 10,
+          "platformFee": {
+            "feeBps": 10,
+            "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+          },
+          "signatureFeeLamports": 0,
+          "signatureFeePayer": null,
+          "prioritizationFeeLamports": 0,
+          "prioritizationFeePayer": null,
+          "rentFeeLamports": 0,
+          "rentFeePayer": null,
+          "transaction": null,
+          "gasless": false,
+          "jitOptimized": false,
+          "taker": null,
+          "inputMint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+          "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "router": "metis",
+          "guaranteedPrice": false,
+          "requestId": "01a25b44-6794-76d8-931c-1b1e26b1cc78",
+          "inUsdValue": 197.93686725287557,
+          "outUsdValue": 198.32977473525347,
+          "swapUsdValue": 198.32977473525347,
+          "priceImpact": 0.19850141503751886,
+          "mode": "ultra",
+          "totalTime": 96
+        }
+      },
+      "quote_metrics": {
+        "quote_gap_seconds": 2.19383,
+        "token_amount_atomic": "70968793606",
+        "returned_usdc": "198.360852",
+        "route_shortfall_usdc": "1.639148",
+        "two_base_signatures_estimate_usdc": "0.0006250371894506634840708546613",
+        "estimated_cost_fraction_before_wallet_specific_fees": "0.008198865185947253317420354275",
+        "remaining_usdc_before_two_percent_limit": "2.360226962810549336515929145",
+        "buy_fee_bps": 10,
+        "sell_fee_bps": 10,
+        "buy_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "sell_fee_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "buy_route": [
+          "BisonFi",
+          "Meteora DLMM",
+          "Pump.fun Amm"
+        ],
+        "sell_route": [
+          "Meteora DLMM",
+          "BisonFi"
+        ],
+        "discovery_pool_used_on_buy": true,
+        "discovery_pool_used_on_sell": false,
+        "wallet_specific_network_fees_status": "Unverified. Wallet-free quotes do not price the final priority fee or token-account setup.",
+        "cost_gate": "Provisionally below 2%, pending wallet-specific fees",
+        "token_amount": "70968.793606"
+      },
+      "mint_controls": {
+        "decimals": 6,
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "supply": "940793019691188",
+        "extensions": [
+          {
+            "extension": "metadataPointer",
+            "state": {
+              "authority": null,
+              "metadataAddress": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"
+            }
+          },
+          {
+            "extension": "tokenMetadata",
+            "state": {
+              "additionalMetadata": [],
+              "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+              "name": "ni hao cat",
+              "symbol": "mihao",
+              "updateAuthority": null,
+              "uri": "https://ipfs.io/ipfs/QmeQnAn1p2n5NkuwCfL3xevKMsnx4vvVsptXqmJD8fVHGu"
+            }
+          }
+        ],
+        "program": "spl-token-2022"
+      }
+    }
+  ],
+  "chain_mint_evidence": {
+    "url": "https://api.mainnet-beta.solana.com",
+    "observed_at": "2026-12-09T14:45:39.528248+00:00",
+    "data": {
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "apiVersion": "4.5.0-rc.1",
+          "slot": 479435036
+        },
+        "value": [
+          {
+            "data": {
+              "parsed": {
+                "info": {
+                  "decimals": 6,
+                  "extensions": [
+                    {
+                      "extension": "metadataPointer",
+                      "state": {
+                        "authority": null,
+                        "metadataAddress": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
+                      }
+                    },
+                    {
+                      "extension": "tokenMetadata",
+                      "state": {
+                        "additionalMetadata": [],
+                        "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+                        "name": "Claudia",
+                        "symbol": "CLAUDIA",
+                        "updateAuthority": null,
+                        "uri": "https://md.sdfgsdfsdf.uk/metadata/mJFdP4p2"
+                      }
+                    }
+                  ],
+                  "freezeAuthority": null,
+                  "isInitialized": true,
+                  "mintAuthority": null,
+                  "supply": "946211320688032"
+                },
+                "type": "mint"
+              },
+              "program": "spl-token-2022",
+              "space": 374
+            },
+            "executable": false,
+            "lamports": 2184821089,
+            "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "rentEpoch": 18446744073709551615,
+            "space": 374
+          },
+          {
+            "data": {
+              "parsed": {
+                "info": {
+                  "decimals": 6,
+                  "extensions": [
+                    {
+                      "extension": "metadataPointer",
+                      "state": {
+                        "authority": null,
+                        "metadataAddress": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+                      }
+                    },
+                    {
+                      "extension": "tokenMetadata",
+                      "state": {
+                        "additionalMetadata": [],
+                        "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+                        "name": "\u30d1\u30f3\u30c1",
+                        "symbol": "Punch",
+                        "updateAuthority": null,
+                        "uri": "https://metadata.rapidlaunch.io/metadata/5058a272-31c9-4244-8670-31e9094ad1a2.json"
+                      }
+                    }
+                  ],
+                  "freezeAuthority": null,
+                  "isInitialized": true,
+                  "mintAuthority": null,
+                  "supply": "999703903266517"
+                },
+                "type": "mint"
+              },
+              "program": "spl-token-2022",
+              "space": 414
+            },
+            "executable": false,
+            "lamports": 69458208524,
+            "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "rentEpoch": 18446744073709551615,
+            "space": 414
+          },
+          {
+            "data": {
+              "parsed": {
+                "info": {
+                  "decimals": 6,
+                  "extensions": [
+                    {
+                      "extension": "metadataPointer",
+                      "state": {
+                        "authority": null,
+                        "metadataAddress": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"
+                      }
+                    },
+                    {
+                      "extension": "tokenMetadata",
+                      "state": {
+                        "additionalMetadata": [],
+                        "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+                        "name": "ni hao cat",
+                        "symbol": "mihao",
+                        "updateAuthority": null,
+                        "uri": "https://ipfs.io/ipfs/QmeQnAn1p2n5NkuwCfL3xevKMsnx4vvVsptXqmJD8fVHGu"
+                      }
+                    }
+                  ],
+                  "freezeAuthority": null,
+                  "isInitialized": true,
+                  "mintAuthority": null,
+                  "supply": "940793019691188"
+                },
+                "type": "mint"
+              },
+              "program": "spl-token-2022",
+              "space": 400
+            },
+            "executable": false,
+            "lamports": 1464136016,
+            "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "rentEpoch": 18446744073709551615,
+            "space": 400
+          }
+        ]
+      },
+      "id": 1
+    },
+    "method": "getMultipleAccounts",
+    "params": [
+      [
+        "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"
+      ],
+      {
+        "encoding": "jsonParsed",
+        "commitment": "confirmed"
+      }
+    ]
+  }
+}
